@@ -1,0 +1,10 @@
+PROJECT: Nutrition Assistant
+
+GitHub:
+https://github.com/gyanasai2004/Nutrition_Assistant
+
+Frontend (Netlify):
+https://nutrition-assistant-mjz4.netlify.app/
+
+Backend (Render):
+https://nutrition-assistant-backend-be1p.onrender.com
